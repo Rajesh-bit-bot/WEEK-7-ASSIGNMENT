@@ -1,0 +1,42 @@
+### Health check
+GET http://localhost:5001/health
+
+### Create a task
+POST http://localhost:5001/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Complete Week 7 assignment",
+  "description": "Build and test the REST API",
+  "isCompleted": false
+}
+
+### Get all tasks
+GET http://localhost:5001/api/tasks
+
+### Get incomplete tasks
+GET http://localhost:5001/api/tasks?completed=false
+
+### Get one task (replace ID)
+GET http://localhost:5001/api/tasks/REPLACE_WITH_TASK_ID
+
+### Update some fields (replace ID)
+PATCH http://localhost:5001/api/tasks/REPLACE_WITH_TASK_ID
+Content-Type: application/json
+
+{
+  "isCompleted": true
+}
+
+### Replace task (replace ID)
+PUT http://localhost:5001/api/tasks/REPLACE_WITH_TASK_ID
+Content-Type: application/json
+
+{
+  "title": "Updated task",
+  "description": "Updated description",
+  "isCompleted": true
+}
+
+### Delete task (replace ID)
+DELETE http://localhost:5001/api/tasks/REPLACE_WITH_TASK_ID
